@@ -1,0 +1,4 @@
+data/
+derivatives/
+*.nii.gz
+*.tsv

@@ -1,0 +1,15 @@
+# Core Jupyter stack
+notebook==7.1.2
+jupyter==1.0.0
+jupyterlab==4.1.8
+jupyter-core==5.7.2
+
+# Kernel support
+ipykernel==6.29.5
+ipython==8.27.0
+traitlets==5.14.3
+
+# VS Code + extensions compatibility
+nbconvert==7.16.4
+nbformat==5.10.4
+tornado==6.4.1
